@@ -238,6 +238,7 @@
 | [0624-maximum-distance-in-arrays](https://github.com/panda15963/CodingTestProblems/tree/master/0624-maximum-distance-in-arrays) |
 | [0630-course-schedule-iii](https://github.com/panda15963/CodingTestProblems/tree/master/0630-course-schedule-iii) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/panda15963/CodingTestProblems/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0646-maximum-length-of-pair-chain](https://github.com/panda15963/CodingTestProblems/tree/master/0646-maximum-length-of-pair-chain) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/panda15963/CodingTestProblems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/panda15963/CodingTestProblems/tree/master/1386-cinema-seat-allocation) |
@@ -685,6 +686,7 @@
 | [0641-design-circular-deque](https://github.com/panda15963/CodingTestProblems/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/panda15963/CodingTestProblems/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/panda15963/CodingTestProblems/tree/master/0645-set-mismatch) |
+| [0646-maximum-length-of-pair-chain](https://github.com/panda15963/CodingTestProblems/tree/master/0646-maximum-length-of-pair-chain) |
 | [0835-image-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
@@ -895,6 +897,7 @@
 | [0630-course-schedule-iii](https://github.com/panda15963/CodingTestProblems/tree/master/0630-course-schedule-iii) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/panda15963/CodingTestProblems/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0645-set-mismatch](https://github.com/panda15963/CodingTestProblems/tree/master/0645-set-mismatch) |
+| [0646-maximum-length-of-pair-chain](https://github.com/panda15963/CodingTestProblems/tree/master/0646-maximum-length-of-pair-chain) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1288-remove-covered-intervals](https://github.com/panda15963/CodingTestProblems/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/panda15963/CodingTestProblems/tree/master/1331-rank-transform-of-an-array) |
@@ -1227,6 +1230,7 @@
 | [0629-k-inverse-pairs-array](https://github.com/panda15963/CodingTestProblems/tree/master/0629-k-inverse-pairs-array) |
 | [0638-shopping-offers](https://github.com/panda15963/CodingTestProblems/tree/master/0638-shopping-offers) |
 | [0639-decode-ways-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0639-decode-ways-ii) |
+| [0646-maximum-length-of-pair-chain](https://github.com/panda15963/CodingTestProblems/tree/master/0646-maximum-length-of-pair-chain) |
 | [0788-rotated-digits](https://github.com/panda15963/CodingTestProblems/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0940-distinct-subsequences-ii) |
@@ -2543,6 +2547,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/panda15963/CodingTestProblems/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/panda15963/CodingTestProblems/tree/master/0334-increasing-triplet-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/panda15963/CodingTestProblems/tree/master/0354-russian-doll-envelopes) |
+| [0646-maximum-length-of-pair-chain](https://github.com/panda15963/CodingTestProblems/tree/master/0646-maximum-length-of-pair-chain) |
 ## Sqrt Decomposition
 |  |
 | ------- |
