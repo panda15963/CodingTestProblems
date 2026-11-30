@@ -371,6 +371,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/panda15963/CodingTestProblems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/panda15963/CodingTestProblems/tree/master/0633-sum-of-square-numbers) |
 | [0640-solve-the-equation](https://github.com/panda15963/CodingTestProblems/tree/master/0640-solve-the-equation) |
+| [0650-2-keys-keyboard](https://github.com/panda15963/CodingTestProblems/tree/master/0650-2-keys-keyboard) |
 | [0788-rotated-digits](https://github.com/panda15963/CodingTestProblems/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
@@ -1236,6 +1237,7 @@
 | [0639-decode-ways-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0639-decode-ways-ii) |
 | [0646-maximum-length-of-pair-chain](https://github.com/panda15963/CodingTestProblems/tree/master/0646-maximum-length-of-pair-chain) |
 | [0647-palindromic-substrings](https://github.com/panda15963/CodingTestProblems/tree/master/0647-palindromic-substrings) |
+| [0650-2-keys-keyboard](https://github.com/panda15963/CodingTestProblems/tree/master/0650-2-keys-keyboard) |
 | [0788-rotated-digits](https://github.com/panda15963/CodingTestProblems/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0940-distinct-subsequences-ii) |
