@@ -147,6 +147,7 @@
 | [0639-decode-ways-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0639-decode-ways-ii) |
 | [0640-solve-the-equation](https://github.com/panda15963/CodingTestProblems/tree/master/0640-solve-the-equation) |
 | [0647-palindromic-substrings](https://github.com/panda15963/CodingTestProblems/tree/master/0647-palindromic-substrings) |
+| [0649-dota2-senate](https://github.com/panda15963/CodingTestProblems/tree/master/0649-dota2-senate) |
 | [0657-robot-return-to-origin](https://github.com/panda15963/CodingTestProblems/tree/master/0657-robot-return-to-origin) |
 | [0796-rotate-string](https://github.com/panda15963/CodingTestProblems/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0856-score-of-parentheses) |
@@ -240,6 +241,7 @@
 | [0630-course-schedule-iii](https://github.com/panda15963/CodingTestProblems/tree/master/0630-course-schedule-iii) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/panda15963/CodingTestProblems/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0646-maximum-length-of-pair-chain](https://github.com/panda15963/CodingTestProblems/tree/master/0646-maximum-length-of-pair-chain) |
+| [0649-dota2-senate](https://github.com/panda15963/CodingTestProblems/tree/master/0649-dota2-senate) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/panda15963/CodingTestProblems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/panda15963/CodingTestProblems/tree/master/1386-cinema-seat-allocation) |
@@ -2483,6 +2485,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/panda15963/CodingTestProblems/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/panda15963/CodingTestProblems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/panda15963/CodingTestProblems/tree/master/0641-design-circular-deque) |
+| [0649-dota2-senate](https://github.com/panda15963/CodingTestProblems/tree/master/0649-dota2-senate) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/panda15963/CodingTestProblems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
