@@ -149,6 +149,7 @@
 | [0647-palindromic-substrings](https://github.com/panda15963/CodingTestProblems/tree/master/0647-palindromic-substrings) |
 | [0649-dota2-senate](https://github.com/panda15963/CodingTestProblems/tree/master/0649-dota2-senate) |
 | [0657-robot-return-to-origin](https://github.com/panda15963/CodingTestProblems/tree/master/0657-robot-return-to-origin) |
+| [0664-strange-printer](https://github.com/panda15963/CodingTestProblems/tree/master/0664-strange-printer) |
 | [0796-rotate-string](https://github.com/panda15963/CodingTestProblems/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -1256,6 +1257,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/panda15963/CodingTestProblems/tree/master/0646-maximum-length-of-pair-chain) |
 | [0647-palindromic-substrings](https://github.com/panda15963/CodingTestProblems/tree/master/0647-palindromic-substrings) |
 | [0650-2-keys-keyboard](https://github.com/panda15963/CodingTestProblems/tree/master/0650-2-keys-keyboard) |
+| [0664-strange-printer](https://github.com/panda15963/CodingTestProblems/tree/master/0664-strange-printer) |
 | [0788-rotated-digits](https://github.com/panda15963/CodingTestProblems/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0940-distinct-subsequences-ii) |
