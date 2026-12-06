@@ -701,6 +701,7 @@
 | [0658-find-k-closest-elements](https://github.com/panda15963/CodingTestProblems/tree/master/0658-find-k-closest-elements) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/panda15963/CodingTestProblems/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0661-image-smoother](https://github.com/panda15963/CodingTestProblems/tree/master/0661-image-smoother) |
+| [0665-non-decreasing-array](https://github.com/panda15963/CodingTestProblems/tree/master/0665-non-decreasing-array) |
 | [0835-image-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
