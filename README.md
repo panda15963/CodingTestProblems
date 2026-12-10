@@ -383,6 +383,7 @@
 | [0667-beautiful-arrangement-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0667-beautiful-arrangement-ii) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/panda15963/CodingTestProblems/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0670-maximum-swap](https://github.com/panda15963/CodingTestProblems/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/panda15963/CodingTestProblems/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
@@ -1828,6 +1829,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0669-trim-a-binary-search-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/panda15963/CodingTestProblems/tree/master/1254-number-of-closed-islands) |
@@ -1944,6 +1946,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/panda15963/CodingTestProblems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0655-print-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0655-print-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -2051,6 +2054,7 @@
 | [0526-beautiful-arrangement](https://github.com/panda15963/CodingTestProblems/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/panda15963/CodingTestProblems/tree/master/0638-shopping-offers) |
 | [0645-set-mismatch](https://github.com/panda15963/CodingTestProblems/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/panda15963/CodingTestProblems/tree/master/1386-cinema-seat-allocation) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/panda15963/CodingTestProblems/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/panda15963/CodingTestProblems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
