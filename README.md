@@ -151,6 +151,7 @@
 | [0657-robot-return-to-origin](https://github.com/panda15963/CodingTestProblems/tree/master/0657-robot-return-to-origin) |
 | [0664-strange-printer](https://github.com/panda15963/CodingTestProblems/tree/master/0664-strange-printer) |
 | [0676-implement-magic-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0677-map-sum-pairs) |
 | [0796-rotate-string](https://github.com/panda15963/CodingTestProblems/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -478,6 +479,7 @@
 | [0622-design-circular-queue](https://github.com/panda15963/CodingTestProblems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/panda15963/CodingTestProblems/tree/master/0641-design-circular-deque) |
 | [0676-implement-magic-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0677-map-sum-pairs) |
 | [1352-product-of-the-last-k-numbers](https://github.com/panda15963/CodingTestProblems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/panda15963/CodingTestProblems/tree/master/1357-apply-discount-every-n-orders) |
 | [1622-fancy-sequence](https://github.com/panda15963/CodingTestProblems/tree/master/1622-fancy-sequence) |
@@ -1445,6 +1447,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/panda15963/CodingTestProblems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/panda15963/CodingTestProblems/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0676-implement-magic-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0677-map-sum-pairs) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/panda15963/CodingTestProblems/tree/master/1189-maximum-number-of-balloons) |
@@ -1881,6 +1884,7 @@
 | [0440-k-th-smallest-in-lexicographical-order](https://github.com/panda15963/CodingTestProblems/tree/master/0440-k-th-smallest-in-lexicographical-order) |
 | [0472-concatenated-words](https://github.com/panda15963/CodingTestProblems/tree/master/0472-concatenated-words) |
 | [0676-implement-magic-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0676-implement-magic-dictionary) |
+| [0677-map-sum-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0677-map-sum-pairs) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/panda15963/CodingTestProblems/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3093-longest-common-suffix-queries](https://github.com/panda15963/CodingTestProblems/tree/master/3093-longest-common-suffix-queries) |
