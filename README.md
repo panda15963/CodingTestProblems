@@ -152,6 +152,7 @@
 | [0664-strange-printer](https://github.com/panda15963/CodingTestProblems/tree/master/0664-strange-printer) |
 | [0676-implement-magic-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0677-map-sum-pairs) |
+| [0678-valid-parenthesis-string](https://github.com/panda15963/CodingTestProblems/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/panda15963/CodingTestProblems/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -252,6 +253,7 @@
 | [0649-dota2-senate](https://github.com/panda15963/CodingTestProblems/tree/master/0649-dota2-senate) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/panda15963/CodingTestProblems/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0670-maximum-swap](https://github.com/panda15963/CodingTestProblems/tree/master/0670-maximum-swap) |
+| [0678-valid-parenthesis-string](https://github.com/panda15963/CodingTestProblems/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/panda15963/CodingTestProblems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/panda15963/CodingTestProblems/tree/master/1386-cinema-seat-allocation) |
@@ -1290,6 +1292,7 @@
 | [0650-2-keys-keyboard](https://github.com/panda15963/CodingTestProblems/tree/master/0650-2-keys-keyboard) |
 | [0664-strange-printer](https://github.com/panda15963/CodingTestProblems/tree/master/0664-strange-printer) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/panda15963/CodingTestProblems/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0678-valid-parenthesis-string](https://github.com/panda15963/CodingTestProblems/tree/master/0678-valid-parenthesis-string) |
 | [0788-rotated-digits](https://github.com/panda15963/CodingTestProblems/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0940-distinct-subsequences-ii) |
@@ -1668,6 +1671,7 @@
 | [0591-tag-validator](https://github.com/panda15963/CodingTestProblems/tree/master/0591-tag-validator) |
 | [0636-exclusive-time-of-functions](https://github.com/panda15963/CodingTestProblems/tree/master/0636-exclusive-time-of-functions) |
 | [0654-maximum-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0654-maximum-binary-tree) |
+| [0678-valid-parenthesis-string](https://github.com/panda15963/CodingTestProblems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/panda15963/CodingTestProblems/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -2625,6 +2629,7 @@
 | [0022-generate-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0032-longest-valid-parentheses) |
 | [0241-different-ways-to-add-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0241-different-ways-to-add-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/panda15963/CodingTestProblems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/panda15963/CodingTestProblems/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
