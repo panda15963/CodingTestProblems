@@ -1622,6 +1622,7 @@
 | [0399-evaluate-division](https://github.com/panda15963/CodingTestProblems/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/panda15963/CodingTestProblems/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/panda15963/CodingTestProblems/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/panda15963/CodingTestProblems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/panda15963/CodingTestProblems/tree/master/1267-count-servers-that-communicate) |
@@ -1872,6 +1873,7 @@
 | [0672-bulb-switcher-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0672-bulb-switcher-ii) |
 | [0676-implement-magic-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0676-implement-magic-dictionary) |
 | [0684-redundant-connection](https://github.com/panda15963/CodingTestProblems/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/panda15963/CodingTestProblems/tree/master/1254-number-of-closed-islands) |
@@ -1993,6 +1995,7 @@
 | [0672-bulb-switcher-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0672-bulb-switcher-ii) |
 | [0675-cut-off-trees-for-golf-event](https://github.com/panda15963/CodingTestProblems/tree/master/0675-cut-off-trees-for-golf-event) |
 | [0684-redundant-connection](https://github.com/panda15963/CodingTestProblems/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -2317,6 +2320,7 @@
 | [0399-evaluate-division](https://github.com/panda15963/CodingTestProblems/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/panda15963/CodingTestProblems/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/panda15963/CodingTestProblems/tree/master/0684-redundant-connection) |
+| [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/panda15963/CodingTestProblems/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/2097-valid-arrangement-of-pairs) |
