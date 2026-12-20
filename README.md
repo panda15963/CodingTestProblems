@@ -1885,6 +1885,7 @@
 | [0676-implement-magic-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0676-implement-magic-dictionary) |
 | [0684-redundant-connection](https://github.com/panda15963/CodingTestProblems/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
+| [0687-longest-univalue-path](https://github.com/panda15963/CodingTestProblems/tree/master/0687-longest-univalue-path) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/panda15963/CodingTestProblems/tree/master/1254-number-of-closed-islands) |
@@ -2236,6 +2237,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0669-trim-a-binary-search-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0687-longest-univalue-path](https://github.com/panda15963/CodingTestProblems/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/panda15963/CodingTestProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/panda15963/CodingTestProblems/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/panda15963/CodingTestProblems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -2299,6 +2301,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0662-maximum-width-of-binary-tree) |
 | [0669-trim-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0669-trim-a-binary-search-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0687-longest-univalue-path](https://github.com/panda15963/CodingTestProblems/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/panda15963/CodingTestProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/panda15963/CodingTestProblems/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/panda15963/CodingTestProblems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -2459,6 +2462,7 @@
 | [0508-most-frequent-subtree-sum](https://github.com/panda15963/CodingTestProblems/tree/master/0508-most-frequent-subtree-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/panda15963/CodingTestProblems/tree/master/0563-binary-tree-tilt) |
+| [0687-longest-univalue-path](https://github.com/panda15963/CodingTestProblems/tree/master/0687-longest-univalue-path) |
 ## Bidirectional Search
 |  |
 | ------- |
