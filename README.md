@@ -154,6 +154,7 @@
 | [0677-map-sum-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0677-map-sum-pairs) |
 | [0678-valid-parenthesis-string](https://github.com/panda15963/CodingTestProblems/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0680-valid-palindrome-ii) |
+| [0686-repeated-string-match](https://github.com/panda15963/CodingTestProblems/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/panda15963/CodingTestProblems/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -1652,6 +1653,7 @@
 | [0214-shortest-palindrome](https://github.com/panda15963/CodingTestProblems/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/panda15963/CodingTestProblems/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0572-subtree-of-another-tree) |
+| [0686-repeated-string-match](https://github.com/panda15963/CodingTestProblems/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/panda15963/CodingTestProblems/tree/master/0796-rotate-string) |
 | [2301-match-substring-after-replacement](https://github.com/panda15963/CodingTestProblems/tree/master/2301-match-substring-after-replacement) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/panda15963/CodingTestProblems/tree/master/3474-lexicographically-smallest-generated-string) |
@@ -2582,10 +2584,12 @@
 | [0187-repeated-dna-sequences](https://github.com/panda15963/CodingTestProblems/tree/master/0187-repeated-dna-sequences) |
 | [0214-shortest-palindrome](https://github.com/panda15963/CodingTestProblems/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/panda15963/CodingTestProblems/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/panda15963/CodingTestProblems/tree/master/0686-repeated-string-match) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/panda15963/CodingTestProblems/tree/master/0187-repeated-dna-sequences) |
+| [0686-repeated-string-match](https://github.com/panda15963/CodingTestProblems/tree/master/0686-repeated-string-match) |
 ## Primality Test
 |  |
 | ------- |
@@ -2613,6 +2617,7 @@
 | ------- |
 | [0214-shortest-palindrome](https://github.com/panda15963/CodingTestProblems/tree/master/0214-shortest-palindrome) |
 | [0459-repeated-substring-pattern](https://github.com/panda15963/CodingTestProblems/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/panda15963/CodingTestProblems/tree/master/0686-repeated-string-match) |
 ## Quickselect
 |  |
 | ------- |
