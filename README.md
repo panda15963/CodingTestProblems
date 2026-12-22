@@ -736,6 +736,7 @@
 | [0679-24-game](https://github.com/panda15963/CodingTestProblems/tree/master/0679-24-game) |
 | [0682-baseball-game](https://github.com/panda15963/CodingTestProblems/tree/master/0682-baseball-game) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/panda15963/CodingTestProblems/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
+| [0690-employee-importance](https://github.com/panda15963/CodingTestProblems/tree/master/0690-employee-importance) |
 | [0835-image-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
@@ -1478,6 +1479,7 @@
 | [0659-split-array-into-consecutive-subsequences](https://github.com/panda15963/CodingTestProblems/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0676-implement-magic-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0677-map-sum-pairs) |
+| [0690-employee-importance](https://github.com/panda15963/CodingTestProblems/tree/master/0690-employee-importance) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/panda15963/CodingTestProblems/tree/master/1189-maximum-number-of-balloons) |
@@ -1896,6 +1898,7 @@
 | [0684-redundant-connection](https://github.com/panda15963/CodingTestProblems/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
 | [0687-longest-univalue-path](https://github.com/panda15963/CodingTestProblems/tree/master/0687-longest-univalue-path) |
+| [0690-employee-importance](https://github.com/panda15963/CodingTestProblems/tree/master/0690-employee-importance) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/panda15963/CodingTestProblems/tree/master/1254-number-of-closed-islands) |
@@ -2019,6 +2022,7 @@
 | [0675-cut-off-trees-for-golf-event](https://github.com/panda15963/CodingTestProblems/tree/master/0675-cut-off-trees-for-golf-event) |
 | [0684-redundant-connection](https://github.com/panda15963/CodingTestProblems/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
+| [0690-employee-importance](https://github.com/panda15963/CodingTestProblems/tree/master/0690-employee-importance) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -2250,6 +2254,7 @@
 | [0669-trim-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0669-trim-a-binary-search-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/panda15963/CodingTestProblems/tree/master/0687-longest-univalue-path) |
+| [0690-employee-importance](https://github.com/panda15963/CodingTestProblems/tree/master/0690-employee-importance) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/panda15963/CodingTestProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/panda15963/CodingTestProblems/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/panda15963/CodingTestProblems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
