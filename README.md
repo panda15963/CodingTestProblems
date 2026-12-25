@@ -742,6 +742,7 @@
 | [0690-employee-importance](https://github.com/panda15963/CodingTestProblems/tree/master/0690-employee-importance) |
 | [0691-stickers-to-spell-word](https://github.com/panda15963/CodingTestProblems/tree/master/0691-stickers-to-spell-word) |
 | [0692-top-k-frequent-words](https://github.com/panda15963/CodingTestProblems/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/panda15963/CodingTestProblems/tree/master/0695-max-area-of-island) |
 | [0835-image-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
@@ -1081,6 +1082,7 @@
 | [0566-reshape-the-matrix](https://github.com/panda15963/CodingTestProblems/tree/master/0566-reshape-the-matrix) |
 | [0661-image-smoother](https://github.com/panda15963/CodingTestProblems/tree/master/0661-image-smoother) |
 | [0675-cut-off-trees-for-golf-event](https://github.com/panda15963/CodingTestProblems/tree/master/0675-cut-off-trees-for-golf-event) |
+| [0695-max-area-of-island](https://github.com/panda15963/CodingTestProblems/tree/master/0695-max-area-of-island) |
 | [0835-image-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/panda15963/CodingTestProblems/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/panda15963/CodingTestProblems/tree/master/1260-shift-2d-grid) |
@@ -1657,6 +1659,7 @@
 | [0547-number-of-provinces](https://github.com/panda15963/CodingTestProblems/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/panda15963/CodingTestProblems/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
+| [0695-max-area-of-island](https://github.com/panda15963/CodingTestProblems/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/panda15963/CodingTestProblems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/panda15963/CodingTestProblems/tree/master/1267-count-servers-that-communicate) |
@@ -1912,6 +1915,7 @@
 | [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
 | [0687-longest-univalue-path](https://github.com/panda15963/CodingTestProblems/tree/master/0687-longest-univalue-path) |
 | [0690-employee-importance](https://github.com/panda15963/CodingTestProblems/tree/master/0690-employee-importance) |
+| [0695-max-area-of-island](https://github.com/panda15963/CodingTestProblems/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/panda15963/CodingTestProblems/tree/master/1254-number-of-closed-islands) |
@@ -2038,6 +2042,7 @@
 | [0684-redundant-connection](https://github.com/panda15963/CodingTestProblems/tree/master/0684-redundant-connection) |
 | [0685-redundant-connection-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0685-redundant-connection-ii) |
 | [0690-employee-importance](https://github.com/panda15963/CodingTestProblems/tree/master/0690-employee-importance) |
+| [0695-max-area-of-island](https://github.com/panda15963/CodingTestProblems/tree/master/0695-max-area-of-island) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/panda15963/CodingTestProblems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
