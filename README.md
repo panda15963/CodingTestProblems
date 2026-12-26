@@ -746,6 +746,7 @@
 | [0692-top-k-frequent-words](https://github.com/panda15963/CodingTestProblems/tree/master/0692-top-k-frequent-words) |
 | [0695-max-area-of-island](https://github.com/panda15963/CodingTestProblems/tree/master/0695-max-area-of-island) |
 | [0697-degree-of-an-array](https://github.com/panda15963/CodingTestProblems/tree/master/0697-degree-of-an-array) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/panda15963/CodingTestProblems/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0835-image-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
@@ -1335,6 +1336,7 @@
 | [0688-knight-probability-in-chessboard](https://github.com/panda15963/CodingTestProblems/tree/master/0688-knight-probability-in-chessboard) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/panda15963/CodingTestProblems/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0691-stickers-to-spell-word](https://github.com/panda15963/CodingTestProblems/tree/master/0691-stickers-to-spell-word) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/panda15963/CodingTestProblems/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0788-rotated-digits](https://github.com/panda15963/CodingTestProblems/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0940-distinct-subsequences-ii) |
@@ -1595,6 +1597,7 @@
 | [0638-shopping-offers](https://github.com/panda15963/CodingTestProblems/tree/master/0638-shopping-offers) |
 | [0679-24-game](https://github.com/panda15963/CodingTestProblems/tree/master/0679-24-game) |
 | [0691-stickers-to-spell-word](https://github.com/panda15963/CodingTestProblems/tree/master/0691-stickers-to-spell-word) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/panda15963/CodingTestProblems/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/panda15963/CodingTestProblems/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Enumeration
@@ -2163,6 +2166,7 @@
 | [0672-bulb-switcher-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0672-bulb-switcher-ii) |
 | [0691-stickers-to-spell-word](https://github.com/panda15963/CodingTestProblems/tree/master/0691-stickers-to-spell-word) |
 | [0693-binary-number-with-alternating-bits](https://github.com/panda15963/CodingTestProblems/tree/master/0693-binary-number-with-alternating-bits) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/panda15963/CodingTestProblems/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1386-cinema-seat-allocation](https://github.com/panda15963/CodingTestProblems/tree/master/1386-cinema-seat-allocation) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/panda15963/CodingTestProblems/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/panda15963/CodingTestProblems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -2552,6 +2556,7 @@
 | [0546-remove-boxes](https://github.com/panda15963/CodingTestProblems/tree/master/0546-remove-boxes) |
 | [0638-shopping-offers](https://github.com/panda15963/CodingTestProblems/tree/master/0638-shopping-offers) |
 | [0691-stickers-to-spell-word](https://github.com/panda15963/CodingTestProblems/tree/master/0691-stickers-to-spell-word) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/panda15963/CodingTestProblems/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/panda15963/CodingTestProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Brute-Force Search
 |  |
@@ -2872,6 +2877,7 @@
 | [0526-beautiful-arrangement](https://github.com/panda15963/CodingTestProblems/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/panda15963/CodingTestProblems/tree/master/0638-shopping-offers) |
 | [0691-stickers-to-spell-word](https://github.com/panda15963/CodingTestProblems/tree/master/0691-stickers-to-spell-word) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/panda15963/CodingTestProblems/tree/master/0698-partition-to-k-equal-sum-subsets) |
 ## Rejection Sampling
 |  |
 | ------- |
