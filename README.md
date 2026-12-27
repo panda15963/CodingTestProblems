@@ -2296,6 +2296,7 @@
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/panda15963/CodingTestProblems/tree/master/0687-longest-univalue-path) |
 | [0690-employee-importance](https://github.com/panda15963/CodingTestProblems/tree/master/0690-employee-importance) |
+| [0700-search-in-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/panda15963/CodingTestProblems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/panda15963/CodingTestProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -2362,6 +2363,7 @@
 | [0669-trim-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0669-trim-a-binary-search-tree) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/panda15963/CodingTestProblems/tree/master/0687-longest-univalue-path) |
+| [0700-search-in-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/panda15963/CodingTestProblems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/panda15963/CodingTestProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -2470,6 +2472,7 @@
 | [0538-convert-bst-to-greater-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0538-convert-bst-to-greater-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/panda15963/CodingTestProblems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0669-trim-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0669-trim-a-binary-search-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/panda15963/CodingTestProblems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/panda15963/CodingTestProblems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
