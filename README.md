@@ -501,6 +501,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/panda15963/CodingTestProblems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/panda15963/CodingTestProblems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/panda15963/CodingTestProblems/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/panda15963/CodingTestProblems/tree/master/0707-design-linked-list) |
 | [1352-product-of-the-last-k-numbers](https://github.com/panda15963/CodingTestProblems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/panda15963/CodingTestProblems/tree/master/1357-apply-discount-every-n-orders) |
 | [1622-fancy-sequence](https://github.com/panda15963/CodingTestProblems/tree/master/1622-fancy-sequence) |
@@ -2130,6 +2131,7 @@
 | [0641-design-circular-deque](https://github.com/panda15963/CodingTestProblems/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/panda15963/CodingTestProblems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/panda15963/CodingTestProblems/tree/master/0706-design-hashmap) |
+| [0707-design-linked-list](https://github.com/panda15963/CodingTestProblems/tree/master/0707-design-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/panda15963/CodingTestProblems/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/panda15963/CodingTestProblems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/panda15963/CodingTestProblems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
