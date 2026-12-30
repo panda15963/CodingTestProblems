@@ -500,6 +500,7 @@
 | [0677-map-sum-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0677-map-sum-pairs) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/panda15963/CodingTestProblems/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/panda15963/CodingTestProblems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/panda15963/CodingTestProblems/tree/master/0706-design-hashmap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/panda15963/CodingTestProblems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/panda15963/CodingTestProblems/tree/master/1357-apply-discount-every-n-orders) |
 | [1622-fancy-sequence](https://github.com/panda15963/CodingTestProblems/tree/master/1622-fancy-sequence) |
@@ -755,6 +756,7 @@
 | [0699-falling-squares](https://github.com/panda15963/CodingTestProblems/tree/master/0699-falling-squares) |
 | [0704-binary-search](https://github.com/panda15963/CodingTestProblems/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/panda15963/CodingTestProblems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/panda15963/CodingTestProblems/tree/master/0706-design-hashmap) |
 | [0835-image-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
@@ -1515,6 +1517,7 @@
 | [0692-top-k-frequent-words](https://github.com/panda15963/CodingTestProblems/tree/master/0692-top-k-frequent-words) |
 | [0697-degree-of-an-array](https://github.com/panda15963/CodingTestProblems/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/panda15963/CodingTestProblems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/panda15963/CodingTestProblems/tree/master/0706-design-hashmap) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/panda15963/CodingTestProblems/tree/master/1189-maximum-number-of-balloons) |
@@ -2126,6 +2129,7 @@
 | [0622-design-circular-queue](https://github.com/panda15963/CodingTestProblems/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/panda15963/CodingTestProblems/tree/master/0641-design-circular-deque) |
 | [0705-design-hashset](https://github.com/panda15963/CodingTestProblems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/panda15963/CodingTestProblems/tree/master/0706-design-hashmap) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/panda15963/CodingTestProblems/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/panda15963/CodingTestProblems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/panda15963/CodingTestProblems/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -2665,6 +2669,7 @@
 | [0535-encode-and-decode-tinyurl](https://github.com/panda15963/CodingTestProblems/tree/master/0535-encode-and-decode-tinyurl) |
 | [0572-subtree-of-another-tree](https://github.com/panda15963/CodingTestProblems/tree/master/0572-subtree-of-another-tree) |
 | [0705-design-hashset](https://github.com/panda15963/CodingTestProblems/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/panda15963/CodingTestProblems/tree/master/0706-design-hashmap) |
 | [3934-smallest-unique-subarray](https://github.com/panda15963/CodingTestProblems/tree/master/3934-smallest-unique-subarray) |
 ## Z Algorithm
 |  |
