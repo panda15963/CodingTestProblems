@@ -159,6 +159,7 @@
 | [0692-top-k-frequent-words](https://github.com/panda15963/CodingTestProblems/tree/master/0692-top-k-frequent-words) |
 | [0696-count-binary-substrings](https://github.com/panda15963/CodingTestProblems/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/panda15963/CodingTestProblems/tree/master/0709-to-lower-case) |
+| [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/panda15963/CodingTestProblems/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0796-rotate-string](https://github.com/panda15963/CodingTestProblems/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -1355,6 +1356,7 @@
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/panda15963/CodingTestProblems/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0691-stickers-to-spell-word](https://github.com/panda15963/CodingTestProblems/tree/master/0691-stickers-to-spell-word) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/panda15963/CodingTestProblems/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/panda15963/CodingTestProblems/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0788-rotated-digits](https://github.com/panda15963/CodingTestProblems/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0940-distinct-subsequences-ii) |
@@ -2928,6 +2930,7 @@
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/panda15963/CodingTestProblems/tree/master/0583-delete-operation-for-two-strings) |
+| [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/panda15963/CodingTestProblems/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 ## Convex Hull
 |  |
 | ------- |
