@@ -506,6 +506,7 @@
 | [0705-design-hashset](https://github.com/panda15963/CodingTestProblems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/panda15963/CodingTestProblems/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/panda15963/CodingTestProblems/tree/master/0707-design-linked-list) |
+| [0715-range-module](https://github.com/panda15963/CodingTestProblems/tree/master/0715-range-module) |
 | [1352-product-of-the-last-k-numbers](https://github.com/panda15963/CodingTestProblems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/panda15963/CodingTestProblems/tree/master/1357-apply-discount-every-n-orders) |
 | [1622-fancy-sequence](https://github.com/panda15963/CodingTestProblems/tree/master/1622-fancy-sequence) |
@@ -521,6 +522,7 @@
 | [0493-reverse-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0493-reverse-pairs) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/panda15963/CodingTestProblems/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0699-falling-squares](https://github.com/panda15963/CodingTestProblems/tree/master/0699-falling-squares) |
+| [0715-range-module](https://github.com/panda15963/CodingTestProblems/tree/master/0715-range-module) |
 | [1622-fancy-sequence](https://github.com/panda15963/CodingTestProblems/tree/master/1622-fancy-sequence) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/panda15963/CodingTestProblems/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/panda15963/CodingTestProblems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -2583,6 +2585,7 @@
 | [0493-reverse-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0493-reverse-pairs) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/panda15963/CodingTestProblems/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0699-falling-squares](https://github.com/panda15963/CodingTestProblems/tree/master/0699-falling-squares) |
+| [0715-range-module](https://github.com/panda15963/CodingTestProblems/tree/master/0715-range-module) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/panda15963/CodingTestProblems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/panda15963/CodingTestProblems/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Memoization
