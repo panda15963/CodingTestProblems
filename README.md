@@ -160,6 +160,7 @@
 | [0696-count-binary-substrings](https://github.com/panda15963/CodingTestProblems/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/panda15963/CodingTestProblems/tree/master/0709-to-lower-case) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/panda15963/CodingTestProblems/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
+| [0720-longest-word-in-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0720-longest-word-in-dictionary) |
 | [0796-rotate-string](https://github.com/panda15963/CodingTestProblems/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/panda15963/CodingTestProblems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/panda15963/CodingTestProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -770,6 +771,7 @@
 | [0717-1-bit-and-2-bit-characters](https://github.com/panda15963/CodingTestProblems/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/panda15963/CodingTestProblems/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/panda15963/CodingTestProblems/tree/master/0719-find-k-th-smallest-pair-distance) |
+| [0720-longest-word-in-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0720-longest-word-in-dictionary) |
 | [0835-image-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
@@ -1000,6 +1002,7 @@
 | [0692-top-k-frequent-words](https://github.com/panda15963/CodingTestProblems/tree/master/0692-top-k-frequent-words) |
 | [0710-random-pick-with-blacklist](https://github.com/panda15963/CodingTestProblems/tree/master/0710-random-pick-with-blacklist) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/panda15963/CodingTestProblems/tree/master/0719-find-k-th-smallest-pair-distance) |
+| [0720-longest-word-in-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0720-longest-word-in-dictionary) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1288-remove-covered-intervals](https://github.com/panda15963/CodingTestProblems/tree/master/1288-remove-covered-intervals) |
@@ -1539,6 +1542,7 @@
 | [0705-design-hashset](https://github.com/panda15963/CodingTestProblems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/panda15963/CodingTestProblems/tree/master/0706-design-hashmap) |
 | [0710-random-pick-with-blacklist](https://github.com/panda15963/CodingTestProblems/tree/master/0710-random-pick-with-blacklist) |
+| [0720-longest-word-in-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0720-longest-word-in-dictionary) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/panda15963/CodingTestProblems/tree/master/1189-maximum-number-of-balloons) |
@@ -2005,6 +2009,7 @@
 | [0676-implement-magic-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0676-implement-magic-dictionary) |
 | [0677-map-sum-pairs](https://github.com/panda15963/CodingTestProblems/tree/master/0677-map-sum-pairs) |
 | [0692-top-k-frequent-words](https://github.com/panda15963/CodingTestProblems/tree/master/0692-top-k-frequent-words) |
+| [0720-longest-word-in-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/0720-longest-word-in-dictionary) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/panda15963/CodingTestProblems/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/panda15963/CodingTestProblems/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3093-longest-common-suffix-queries](https://github.com/panda15963/CodingTestProblems/tree/master/3093-longest-common-suffix-queries) |
