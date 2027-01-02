@@ -769,6 +769,7 @@
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/panda15963/CodingTestProblems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/panda15963/CodingTestProblems/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/panda15963/CodingTestProblems/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/panda15963/CodingTestProblems/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0835-image-overlap](https://github.com/panda15963/CodingTestProblems/tree/master/0835-image-overlap) |
 | [0874-walking-robot-simulation](https://github.com/panda15963/CodingTestProblems/tree/master/0874-walking-robot-simulation) |
 | [0877-stone-game](https://github.com/panda15963/CodingTestProblems/tree/master/0877-stone-game) |
@@ -998,6 +999,7 @@
 | [0658-find-k-closest-elements](https://github.com/panda15963/CodingTestProblems/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/panda15963/CodingTestProblems/tree/master/0692-top-k-frequent-words) |
 | [0710-random-pick-with-blacklist](https://github.com/panda15963/CodingTestProblems/tree/master/0710-random-pick-with-blacklist) |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/panda15963/CodingTestProblems/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1096-brace-expansion-ii](https://github.com/panda15963/CodingTestProblems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/panda15963/CodingTestProblems/tree/master/1202-smallest-string-with-swaps) |
 | [1288-remove-covered-intervals](https://github.com/panda15963/CodingTestProblems/tree/master/1288-remove-covered-intervals) |
@@ -1243,6 +1245,7 @@
 | [0658-find-k-closest-elements](https://github.com/panda15963/CodingTestProblems/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/panda15963/CodingTestProblems/tree/master/0680-valid-palindrome-ii) |
 | [0696-count-binary-substrings](https://github.com/panda15963/CodingTestProblems/tree/master/0696-count-binary-substrings) |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/panda15963/CodingTestProblems/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/panda15963/CodingTestProblems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/panda15963/CodingTestProblems/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1861-rotating-the-box](https://github.com/panda15963/CodingTestProblems/tree/master/1861-rotating-the-box) |
@@ -1834,6 +1837,7 @@
 | [0710-random-pick-with-blacklist](https://github.com/panda15963/CodingTestProblems/tree/master/0710-random-pick-with-blacklist) |
 | [0713-subarray-product-less-than-k](https://github.com/panda15963/CodingTestProblems/tree/master/0713-subarray-product-less-than-k) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/panda15963/CodingTestProblems/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/panda15963/CodingTestProblems/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1201-ugly-number-iii](https://github.com/panda15963/CodingTestProblems/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/panda15963/CodingTestProblems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/panda15963/CodingTestProblems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
